@@ -1,0 +1,3 @@
+The Cyber-Shamans of IoU are rogue drone repairmen and grid system administrators. Their initial function was to find and fix all the drones who were put down by the Skeptics. As time went on, and the rogue population diminished, the customs and basic knowledge for survival and life were gradually lost. For this reason, the rogues generally turn to the Cyber-Shamans for important life decisions.
+
+Group rituals are organized at the time of each new Cosmic Ray Shower Festival. Such showers occur once per year and per square meter, but the electric potential transduction process can only be organized once per season and per square kilometer..
